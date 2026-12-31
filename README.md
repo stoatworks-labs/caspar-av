@@ -39,15 +39,15 @@ picture coming out of anything.*
 
 ## Download
 
-**[v0.1.5](https://github.com/stoatworks-labs/caspar-av/releases/tag/v0.1.5)** — prebuilt for macOS, Windows and Linux. Pick your platform:
+**[v0.1.6](https://github.com/stoatworks-labs/caspar-av/releases/tag/v0.1.6)** — prebuilt for macOS, Windows and Linux. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Universal (Apple Silicon + Intel)</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Universal (Apple Silicon + Intel) · .dmg disk image (CLI) | [`caspar-av-0.1.5-macos-universal-cli.dmg`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.5/caspar-av-0.1.5-macos-universal-cli.dmg) | 8.8 MB |
-| Universal (Apple Silicon + Intel) · .pkg installer (CLI) | [`caspar-av-0.1.5-macos-universal-cli.pkg`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.5/caspar-av-0.1.5-macos-universal-cli.pkg) | 8.2 MB |
+| Universal (Apple Silicon + Intel) · .dmg disk image (CLI) | [`caspar-av-0.1.6-macos-universal-cli.dmg`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.6/caspar-av-0.1.6-macos-universal-cli.dmg) | 8.8 MB |
+| Universal (Apple Silicon + Intel) · .pkg installer (CLI) | [`caspar-av-0.1.6-macos-universal-cli.pkg`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.6/caspar-av-0.1.6-macos-universal-cli.pkg) | 8.3 MB |
 | Universal (Apple Silicon + Intel) · .tar.gz archive | [`caspar-av-macos-universal.tar.gz`](https://github.com/stoatworks-labs/caspar-av/releases/latest/download/caspar-av-macos-universal.tar.gz) | 8.2 MB |
 
 </details>
@@ -57,10 +57,10 @@ picture coming out of anything.*
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .exe installer | [`caspar-av-0.1.5-windows-x86_64-setup.exe`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.5/caspar-av-0.1.5-windows-x86_64-setup.exe) | 4.6 MB |
-| ARM64 · .exe installer | [`caspar-av-0.1.5-windows-aarch64-setup.exe`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.5/caspar-av-0.1.5-windows-aarch64-setup.exe) | 4.4 MB |
+| x64 · .exe installer | [`caspar-av-0.1.6-windows-x86_64-setup.exe`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.6/caspar-av-0.1.6-windows-x86_64-setup.exe) | 4.7 MB |
+| ARM64 · .exe installer | [`caspar-av-0.1.6-windows-aarch64-setup.exe`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.6/caspar-av-0.1.6-windows-aarch64-setup.exe) | 4.5 MB |
 | x64 · .zip archive | [`caspar-av-windows-x86_64.zip`](https://github.com/stoatworks-labs/caspar-av/releases/latest/download/caspar-av-windows-x86_64.zip) | 5.2 MB |
-| ARM64 · .zip archive | [`caspar-av-windows-aarch64.zip`](https://github.com/stoatworks-labs/caspar-av/releases/latest/download/caspar-av-windows-aarch64.zip) | 5.1 MB |
+| ARM64 · .zip archive | [`caspar-av-windows-aarch64.zip`](https://github.com/stoatworks-labs/caspar-av/releases/latest/download/caspar-av-windows-aarch64.zip) | 5.2 MB |
 
 </details>
 
@@ -69,10 +69,10 @@ picture coming out of anything.*
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .deb package (Debian/Ubuntu) | [`caspar-av_0.1.5_amd64.deb`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.5/caspar-av_0.1.5_amd64.deb) | 3.0 MB |
-| ARM64 · .deb package (Debian/Ubuntu) | [`caspar-av_0.1.5_arm64.deb`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.5/caspar-av_0.1.5_arm64.deb) | 3.0 MB |
-| x64 · .rpm package (Fedora/RHEL) | [`caspar-av-0.1.5-1.x86_64.rpm`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.5/caspar-av-0.1.5-1.x86_64.rpm) | 3.1 MB |
-| ARM64 · .rpm package (Fedora/RHEL) | [`caspar-av-0.1.5-1.aarch64.rpm`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.5/caspar-av-0.1.5-1.aarch64.rpm) | 3.1 MB |
+| x64 · .deb package (Debian/Ubuntu) | [`caspar-av_0.1.6_amd64.deb`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.6/caspar-av_0.1.6_amd64.deb) | 3.0 MB |
+| ARM64 · .deb package (Debian/Ubuntu) | [`caspar-av_0.1.6_arm64.deb`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.6/caspar-av_0.1.6_arm64.deb) | 3.1 MB |
+| x64 · .rpm package (Fedora/RHEL) | [`caspar-av-0.1.6-1.x86_64.rpm`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.6/caspar-av-0.1.6-1.x86_64.rpm) | 3.1 MB |
+| ARM64 · .rpm package (Fedora/RHEL) | [`caspar-av-0.1.6-1.aarch64.rpm`](https://github.com/stoatworks-labs/caspar-av/releases/download/v0.1.6/caspar-av-0.1.6-1.aarch64.rpm) | 3.1 MB |
 | x64 · .tar.gz archive | [`caspar-av-linux-x86_64.tar.gz`](https://github.com/stoatworks-labs/caspar-av/releases/latest/download/caspar-av-linux-x86_64.tar.gz) | 5.8 MB |
 | ARM64 · .tar.gz archive | [`caspar-av-linux-aarch64.tar.gz`](https://github.com/stoatworks-labs/caspar-av/releases/latest/download/caspar-av-linux-aarch64.tar.gz) | 5.8 MB |
 
