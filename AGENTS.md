@@ -15,7 +15,7 @@ CasparCG is presented as a *broadcast playout* engine, but the pieces needed to 
 a *live-events media server* are already in it and simply unexposed. caspar-AV adds the
 layer above: a **show** — canvas, screens, cues, pads — that compiles down to AMCP.
 
-Public repo, MIT, **v0.1.5**. Not affiliated with or endorsed by the CasparCG project.
+Public repo, MIT, **v0.1.6**. Not affiliated with or endorsed by the CasparCG project.
 
 ## 2. Why a daemon and not just a web page
 

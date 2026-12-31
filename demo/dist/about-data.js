@@ -12,7 +12,7 @@
 window.STOATWORKS_ABOUT = Object.assign({
   "name": "caspar-AV",
   "slug": "caspar-av",
-  "version": "v0.1.5",
+  "version": "v0.1.6",
   "hook": "CasparCG media server console",
   "licence": "MIT",
   "guide": "https://stoatworks-labs.com/software/caspar-av/guide/",
